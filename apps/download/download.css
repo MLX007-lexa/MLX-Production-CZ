@@ -1,0 +1,36 @@
+:root {
+  --bg: #fafaf8; --fg: #1c1c1a; --muted: #65655f; --card: #fff; --line: #dcdcd4;
+  --accent: #2f5bd8; --warn-bg: #fff3c4; --warn-fg: #5a4300;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161615; --fg: #ececE6; --muted: #a2a29a; --card: #1f1f1d; --line: #38382f;
+          --accent: #8aa8ff; --warn-bg: #4a3b00; --warn-fg: #ffe9a3; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+.banner { background: var(--warn-bg); color: var(--warn-fg); text-align: center;
+  padding: 8px 16px; font-weight: 600; font-size: 14px; }
+h1 { margin: 28px 0 4px; font-size: 32px; }
+.lead { color: var(--muted); margin-top: 0; }
+.status { margin: 16px 0; color: var(--muted); }
+.status.error { color: #b3261e; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px;
+  display: flex; flex-direction: column; gap: 8px; }
+.card h2 { margin: 0; font-size: 20px; }
+.card .tag { font-size: 12px; color: var(--muted); }
+.card .meta { font-size: 14px; color: var(--muted); margin: 0; }
+.card .notes { font-size: 14px; margin: 0; white-space: pre-wrap; }
+.btn { display: inline-block; text-align: center; background: var(--accent); color: #fff;
+  text-decoration: none; padding: 10px 14px; border-radius: 8px; font-weight: 600; margin-top: auto; }
+@media (prefers-color-scheme: dark) { .btn { color: #101010; } }
+.btn[aria-disabled="true"] { background: var(--line); color: var(--muted); pointer-events: none; }
+details { font-size: 13px; color: var(--muted); }
+code, .hash { font: 12px/1.4 ui-monospace, Consolas, monospace; word-break: break-all; }
+.dev { margin: 36px 0 24px; }
+.feeds { padding-left: 18px; }
+.feeds li { margin: 6px 0; }
+.small { font-size: 13px; color: var(--muted); padding-bottom: 32px; }

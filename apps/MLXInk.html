@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MLX Downloads (Staging)</title>
+<link rel="stylesheet" href="download/download.css">
+</head>
+<body>
+<div class="banner" role="note">STAGING / TEST SITE: builds here are for testing only and are not public releases.</div>
+
+<header class="wrap">
+  <h1>MLX downloads</h1>
+  <p class="lead">Windows x64 installers for the MLX apps. No sign-in needed. You can also
+    <a href="./">use MLX Ink in your browser</a>
+    (<a href="cast/">Cast</a>, <a href="storyboard/">Storyboard</a>).</p>
+</header>
+
+<main class="wrap">
+  <div id="status" class="status" role="status" aria-live="polite">Loading downloads...</div>
+  <section id="cards" class="cards" aria-label="Windows downloads"></section>
+
+  <section class="dev" aria-labelledby="feeds-h">
+    <h2 id="feeds-h">Test update feeds (for developers)</h2>
+    <p>Each app has its own feed. Put the matching URL in that app's test-only Tauri configuration.
+       Never point a production build at these.</p>
+    <ul id="feeds" class="feeds"></ul>
+  </section>
+</main>
+
+<footer class="wrap small">
+  <p>Installer publisher metadata says "MLX Production". That label is not a digital signature;
+     Windows may show an "unknown publisher" warning until code signing is set up.</p>
+</footer>
+
+<script src="download/download.js"></script>
+</body>
+</html>
